@@ -1,0 +1,42 @@
+{
+ "id": "2027-01-17_1230_M7-009",
+ "folder": "2027-01-17_1230_M7-009",
+ "publish_at": "2026-12-12T07:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "cover_time_ms": 500,
+ "platforms": [
+  "instagram",
+  "tiktok"
+ ],
+ "caption": "That 13 is not the height of this cone.\n\nThe cone formula needs the straight-up height. Slant 13 and radius 5 make a right triangle, so find h before you plug in.\n\nComment your answer before you check.",
+ "tiktok_caption": "That 13 is the slant, not the height. Find h first.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATpractice"
+ ],
+ "hashtags_tiktok": [
+  "#studytok",
+  "#satprep",
+  "#sattips",
+  "#digitalsat",
+  "#satmath"
+ ],
+ "youtube": {
+  "title": "Cone Volume From Slant Height | SAT Geometry",
+  "description": "Use the Pythagorean theorem to turn slant height into height before finding a cone's volume. SAT-style practice question (original).",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep"
+  ]
+ },
+ "tiktok_mode": "direct",
+ "ai_label": true,
+ "music": "original lo-fi bed"
+}

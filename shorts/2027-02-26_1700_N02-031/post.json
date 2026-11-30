@@ -1,0 +1,42 @@
+{
+ "id": "2027-02-26_1700_N02-031",
+ "folder": "2027-02-26_1700_N02-031",
+ "publish_at": "2026-12-12T19:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "cover_time_ms": 500,
+ "platforms": [
+  "instagram",
+  "tiktok"
+ ],
+ "caption": "It looks nonlinear, but one factoring move makes this system linear.\n\nx² − y² = (x + y)(x − y). You know x + y, so divide to get x − y, then add or subtract the two linear equations.\n\nComment your y before you check.",
+ "tiktok_caption": "x² − y² = 60 and x + y = 10. Find y in one factoring move.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATpractice"
+ ],
+ "hashtags_tiktok": [
+  "#studytok",
+  "#satprep",
+  "#sattips",
+  "#digitalsat",
+  "#satmath"
+ ],
+ "youtube": {
+  "title": "Difference of Squares System: x² − y² = 60 (SAT)",
+  "description": "Factor x² − y², substitute x + y, then solve the linear system. SAT-style practice question (original).",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep"
+  ]
+ },
+ "tiktok_mode": "direct",
+ "ai_label": true,
+ "music": "original lo-fi bed"
+}

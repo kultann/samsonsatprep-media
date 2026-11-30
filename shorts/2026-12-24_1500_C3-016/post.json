@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-24_1500_C3-016",
+ "folder": "2026-12-24_1500_C3-016",
+ "publish_at": "2026-12-12T16:00:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "cover_time_ms": 500,
+ "platforms": [
+  "instagram",
+  "tiktok"
+ ],
+ "caption": "A jury is one thing, not twelve people, at least in grammar.\n\nGroup nouns like band, team, and committee are singular on the SAT. The band practices. The band tunes its instruments.\n\nSave this for test day.",
+ "tiktok_caption": "A jury is one thing, not twelve people. The band practices, not practice.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#SATreading",
+  "#SATgrammar",
+  "#DigitalSAT"
+ ],
+ "hashtags_tiktok": [
+  "#studytok",
+  "#satprep",
+  "#sattips",
+  "#digitalsat",
+  "#satgrammar"
+ ],
+ "youtube": {
+  "title": "SAT Grammar: Collective Nouns Are Singular",
+  "description": "In American English, collective nouns like jury, team, and band take singular verbs and the pronoun its.",
+  "hashtags": [
+   "#SAT",
+   "#SATgrammar",
+   "#DigitalSAT",
+   "#SATprep"
+  ]
+ },
+ "tiktok_mode": "direct",
+ "ai_label": true,
+ "music": "original lo-fi bed"
+}

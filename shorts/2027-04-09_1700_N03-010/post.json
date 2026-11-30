@@ -1,0 +1,42 @@
+{
+ "id": "2027-04-09_1700_N03-010",
+ "folder": "2027-04-09_1700_N03-010",
+ "publish_at": "2026-12-13T19:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "cover_time_ms": 500,
+ "platforms": [
+  "instagram",
+  "tiktok"
+ ],
+ "caption": "The longest rod isn't on the floor.\n\nThe floor diagonal is only about 12.6. Tilt the rod corner to corner and use Pythagoras a second time.\n\nSave this for your next geometry set.",
+ "tiktok_caption": "The longest rod in a box goes corner to corner, not across the floor.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATpractice"
+ ],
+ "hashtags_tiktok": [
+  "#studytok",
+  "#satprep",
+  "#sattips",
+  "#digitalsat",
+  "#satmath"
+ ],
+ "youtube": {
+  "title": "SAT Geometry: Longest Rod in a Box (3D Diagonal)",
+  "description": "Use the Pythagorean theorem twice to find the space diagonal of a box. SAT-style practice question (original).",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep"
+  ]
+ },
+ "tiktok_mode": "direct",
+ "ai_label": true,
+ "music": "original lo-fi bed"
+}

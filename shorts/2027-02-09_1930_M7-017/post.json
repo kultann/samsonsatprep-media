@@ -1,0 +1,42 @@
+{
+ "id": "2027-02-09_1930_M7-017",
+ "folder": "2027-02-09_1930_M7-017",
+ "publish_at": "2026-12-13T07:30:00-06:00",
+ "type": "short",
+ "video": "video.mp4",
+ "cover": "cover.jpg",
+ "cover_time_ms": 500,
+ "platforms": [
+  "instagram",
+  "tiktok"
+ ],
+ "caption": "16 feet? That flagpole's too short.\n\nThe student is taller than their shadow, so the flagpole must be too. Keep height over shadow on both sides: 5.4/3.6 = h/24.\n\nComment your answer before you check.",
+ "tiktok_caption": "16 feet? That flagpole's too short. Keep the ratio straight.",
+ "hashtags_instagram": [
+  "#SAT",
+  "#SATprep",
+  "#SATmath",
+  "#DigitalSAT",
+  "#SATpractice"
+ ],
+ "hashtags_tiktok": [
+  "#studytok",
+  "#satprep",
+  "#sattips",
+  "#digitalsat",
+  "#satmath"
+ ],
+ "youtube": {
+  "title": "Shadow Problems With Similar Triangles | SAT Geometry",
+  "description": "Set up height over shadow on both sides of the proportion. SAT-style practice question (original).",
+  "hashtags": [
+   "#SAT",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATprep"
+  ]
+ },
+ "tiktok_mode": "direct",
+ "ai_label": true,
+ "music": "original lo-fi bed"
+}

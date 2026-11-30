@@ -10107,6 +10107,258 @@
   "music": "original lo-fi bed"
  },
  {
+  "id": "2027-01-17_1230_M7-009",
+  "folder": "2027-01-17_1230_M7-009",
+  "publish_at": "2026-12-12T07:30:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "That 13 is not the height of this cone.\n\nThe cone formula needs the straight-up height. Slant 13 and radius 5 make a right triangle, so find h before you plug in.\n\nComment your answer before you check.",
+  "tiktok_caption": "That 13 is the slant, not the height. Find h first.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATpractice"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satmath"
+  ],
+  "youtube": {
+   "title": "Cone Volume From Slant Height | SAT Geometry",
+   "description": "Use the Pythagorean theorem to turn slant height into height before finding a cone's volume. SAT-style practice question (original).",
+   "hashtags": [
+    "#SAT",
+    "#SATmath",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
+  "id": "2026-12-24_1500_C3-016",
+  "folder": "2026-12-24_1500_C3-016",
+  "publish_at": "2026-12-12T16:00:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "A jury is one thing, not twelve people, at least in grammar.\n\nGroup nouns like band, team, and committee are singular on the SAT. The band practices. The band tunes its instruments.\n\nSave this for test day.",
+  "tiktok_caption": "A jury is one thing, not twelve people. The band practices, not practice.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATreading",
+   "#SATgrammar",
+   "#DigitalSAT"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satgrammar"
+  ],
+  "youtube": {
+   "title": "SAT Grammar: Collective Nouns Are Singular",
+   "description": "In American English, collective nouns like jury, team, and band take singular verbs and the pronoun its.",
+   "hashtags": [
+    "#SAT",
+    "#SATgrammar",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
+  "id": "2027-02-26_1700_N02-031",
+  "folder": "2027-02-26_1700_N02-031",
+  "publish_at": "2026-12-12T19:30:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "It looks nonlinear, but one factoring move makes this system linear.\n\nx² − y² = (x + y)(x − y). You know x + y, so divide to get x − y, then add or subtract the two linear equations.\n\nComment your y before you check.",
+  "tiktok_caption": "x² − y² = 60 and x + y = 10. Find y in one factoring move.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATpractice"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satmath"
+  ],
+  "youtube": {
+   "title": "Difference of Squares System: x² − y² = 60 (SAT)",
+   "description": "Factor x² − y², substitute x + y, then solve the linear system. SAT-style practice question (original).",
+   "hashtags": [
+    "#SAT",
+    "#SATmath",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
+  "id": "2027-02-09_1930_M7-017",
+  "folder": "2027-02-09_1930_M7-017",
+  "publish_at": "2026-12-13T07:30:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "16 feet? That flagpole's too short.\n\nThe student is taller than their shadow, so the flagpole must be too. Keep height over shadow on both sides: 5.4/3.6 = h/24.\n\nComment your answer before you check.",
+  "tiktok_caption": "16 feet? That flagpole's too short. Keep the ratio straight.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATpractice"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satmath"
+  ],
+  "youtube": {
+   "title": "Shadow Problems With Similar Triangles | SAT Geometry",
+   "description": "Set up height over shadow on both sides of the proportion. SAT-style practice question (original).",
+   "hashtags": [
+    "#SAT",
+    "#SATmath",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
+  "id": "2027-01-20_1230_C3-023",
+  "folder": "2027-01-20_1230_C3-023",
+  "publish_at": "2026-12-13T16:00:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "No new subject after \"and\"? Then no comma before it.\n\n\"Leah repaired the bike and rode it\" has one subject doing two things, so no comma. Add \"she\" and the comma comes back.\n\nSave this for test day.",
+  "tiktok_caption": "No new subject after \"and\"? Then no comma before it.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATreading",
+   "#SATgrammar",
+   "#DigitalSAT"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satgrammar"
+  ],
+  "youtube": {
+   "title": "SAT Comma Rule: Compound Verbs Get No Comma",
+   "description": "A comma before \"and\" is only for joining two complete sentences. One subject doing two things gets no comma.",
+   "hashtags": [
+    "#SAT",
+    "#SATgrammar",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
+  "id": "2027-04-09_1700_N03-010",
+  "folder": "2027-04-09_1700_N03-010",
+  "publish_at": "2026-12-13T19:30:00-06:00",
+  "type": "short",
+  "video": "video.mp4",
+  "cover": "cover.jpg",
+  "cover_time_ms": 500,
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "caption": "The longest rod isn't on the floor.\n\nThe floor diagonal is only about 12.6. Tilt the rod corner to corner and use Pythagoras a second time.\n\nSave this for your next geometry set.",
+  "tiktok_caption": "The longest rod in a box goes corner to corner, not across the floor.",
+  "hashtags_instagram": [
+   "#SAT",
+   "#SATprep",
+   "#SATmath",
+   "#DigitalSAT",
+   "#SATpractice"
+  ],
+  "hashtags_tiktok": [
+   "#studytok",
+   "#satprep",
+   "#sattips",
+   "#digitalsat",
+   "#satmath"
+  ],
+  "youtube": {
+   "title": "SAT Geometry: Longest Rod in a Box (3D Diagonal)",
+   "description": "Use the Pythagorean theorem twice to find the space diagonal of a box. SAT-style practice question (original).",
+   "hashtags": [
+    "#SAT",
+    "#SATmath",
+    "#DigitalSAT",
+    "#SATprep"
+   ]
+  },
+  "tiktok_mode": "direct",
+  "ai_label": true,
+  "music": "original lo-fi bed"
+ },
+ {
   "id": "2026-11-06_1700_P0-026",
   "folder": "2026-11-06_1700_P0-026",
   "publish_at": "2026-12-27T19:30:00-06:00",
